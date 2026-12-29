@@ -1,0 +1,6 @@
+{
+  "name": "COD FPS Optimizer",
+  "description": "Dedicated Android gaming performance and 120Hz display manager for Call of Durniti.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

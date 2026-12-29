@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">COD Optimizer</string>
+    <string name="brand_title">COD FPS OPTIMIZER</string>
+    <string name="brand_subtitle">ডিসপ্লে ও পারফরম্যান্স ম্যানেজার</string>
+    <string name="shortcut_call_of_durniti">Call of Durniti</string>
+
+    <!-- Navigation -->
+    <string name="nav_dashboard">ড্যাশবোর্ড</string>
+    <string name="nav_monitor">মনিটর</string>
+    <string name="nav_optimize">অপ্টিমাইজ</string>
+    <string name="nav_settings">সেটিংস</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_refresh_label">ডিসপ্লে রিফ্রেশ রেট</string>
+    <string name="dashboard_display_cap">ডিসপ্লে সক্ষমতা</string>
+    <string name="dashboard_active_mode">সক্রিয়</string>
+    <string name="dashboard_max_supported">সর্বোচ্চ %1$d Hz</string>
+    <string name="dashboard_resolution_fmt">%1$s • %2$d Hz প্যানেল</string>
+    <string name="dashboard_open_display_settings">ডিসপ্লে সেটিংস</string>
+    <string name="dashboard_android_limit_short">শুধু অ্যাপ প্রিভিউ • সিস্টেম রেট Android সেটিংসে পরিবর্তন করুন</string>
+    <string name="dashboard_game_title">Call of Durniti</string>
+    <string name="dashboard_game_subtitle">অফিশিয়াল ওয়েব গেম • Chrome-এ নিরাপদে চালু হবে</string>
+    <string name="dashboard_launch_button">গেম চালু করুন</string>
+    <string name="dashboard_pin_shortcut">শর্টকাট যোগ</string>
+    <string name="dashboard_chrome_detected">Chrome প্রস্তুত</string>
+    <string name="dashboard_browser_fallback">ডিফল্ট ব্রাউজার</string>
+
+    <!-- Quick metrics -->
+    <string name="metric_ram_title">RAM ব্যবহৃত</string>
+    <string name="metric_ram_avail_fmt">%1$s খালি</string>
+    <string name="metric_thermal_title">থার্মাল অবস্থা</string>
+    <string name="metric_battery_title">ব্যাটারি</string>
+    <string name="metric_battery_charging">চার্জ হচ্ছে</string>
+    <string name="metric_readiness_title">প্রস্তুতি</string>
+    <string name="readiness_optimal">সেরা</string>
+    <string name="readiness_good">ভালো</string>
+    <string name="readiness_caution">সতর্কতা</string>
+
+    <!-- Honesty / Game FPS Banner -->
+    <string name="game_fps_status_title">গেম FPS পাওয়া যাচ্ছে না</string>
+    <string name="game_fps_status_body">নিরাপত্তার জন্য Android Chrome-এর গ্রাফিক্স বাফার আলাদা রাখে। Call of Durniti-র আসল FPS বাইরে থেকে পড়া সম্ভব নয়—এখানে শুধু ডিসপ্লে রিফ্রেশ রেট ও অ্যাপের ফ্রেম পেসিং দেখানো হয়।</string>
+    <string name="badge_display_hz_only">Hz ≠ FPS</string>
+
+    <!-- Thermal Levels -->
+    <string name="thermal_normal">স্বাভাবিক</string>
+    <string name="thermal_light">হালকা গরম</string>
+    <string name="thermal_moderate">মাঝারি</string>
+    <string name="thermal_severe">বেশি গরম</string>
+    <string name="thermal_critical">অত্যধিক গরম</string>
+    <string name="thermal_emergency">জরুরি অবস্থা</string>
+    <string name="thermal_shutdown">শাটডাউন ঝুঁকি</string>
+    <string name="thermal_unknown">পাওয়া যায়নি</string>
+
+    <!-- Monitor Screen -->
+    <string name="monitor_title">পারফরম্যান্স মনিটর</string>
+    <string name="monitor_subtitle">অফিশিয়াল Android API থেকে সরাসরি হার্ডওয়্যার তথ্য</string>
+    <string name="monitor_cpu_title">CPU ও প্ল্যাটফর্ম</string>
+    <string name="monitor_cpu_cores_fmt">%1$d কোর</string>
+    <string name="monitor_cpu_freq_restricted">ক্লক ফ্রিকোয়েন্সি Android দ্বারা সীমাবদ্ধ</string>
+    <string name="monitor_cpu_freq_fmt">%1$d MHz / %2$d MHz</string>
+    <string name="monitor_cpu_max_only_fmt">সর্বোচ্চ %1$d MHz (বর্তমান মান সীমাবদ্ধ)</string>
+    <string name="monitor_cpu_abi_label">ABI</string>
+    <string name="monitor_cpu_hw_label">হার্ডওয়্যার</string>
+
+    <string name="monitor_ram_title">RAM মনিটর</string>
+    <string name="monitor_ram_total_fmt">মোট %1$s</string>
+    <string name="monitor_ram_used_fmt">ব্যবহৃত %1$s</string>
+    <string name="monitor_ram_free_fmt">উপলব্ধ %1$s</string>
+    <string name="monitor_ram_low_warning">সিস্টেমে মেমোরি চাপ বেশি</string>
+
+    <string name="monitor_thermal_title">থার্মাল ও ব্যাটারি</string>
+    <string name="monitor_battery_temp_fmt">%1$.1f°C</string>
+    <string name="monitor_temp_unavailable">তাপমাত্রা নেই</string>
+    <string name="monitor_voltage_fmt">%1$d mV</string>
+    <string name="monitor_headroom_fmt">থার্মাল হেডরুম: %1$.2f</string>
+    <string name="monitor_power_save_on">ব্যাটারি সেভার চালু</string>
+    <string name="monitor_power_save_off">সাধারণ পাওয়ার মোড</string>
+    <string name="monitor_thermal_api_note">Android PowerManager থার্মাল API</string>
+
+    <string name="monitor_frame_title">ফ্রেম-টাইম স্থায়িত্ব</string>
+    <string name="monitor_frame_disclaimer">অ্যাপের নিজস্ব VSYNC পেসিং প্রোব (Call of Durniti FPS নয়)</string>
+    <string name="monitor_probe_pause">বিরতি</string>
+    <string name="monitor_probe_resume">পরিমাপ</string>
+    <string name="monitor_probe_reset">রিসেট</string>
+    <string name="monitor_frame_avg">গড় ফ্রেম</string>
+    <string name="monitor_frame_budget">টার্গেট বাজেট</string>
+    <string name="monitor_frame_jitter">জিটার</string>
+    <string name="monitor_frame_jank">বাজেট অতিক্রম</string>
+    <string name="monitor_frame_stability_fmt">%1$d%% স্থিতিশীল</string>
+    <string name="monitor_frame_empty">লাইভ VSYNC ফ্রেম-টাইম দেখতে প্রোব চালু করুন।</string>
+
+    <!-- Optimize Screen -->
+    <string name="optimize_title">নিরাপদ অপ্টিমাইজেশন</string>
+    <string name="optimize_subtitle">রুট নেই, ওভারক্লকিং নেই, অ্যান্টি-চিট নিরাপদ</string>
+    <string name="optimize_progress_fmt">%1$d / %2$d সম্পন্ন</string>
+    <string name="optimize_section_checklist">Chrome ও ডিভাইস চেকলিস্ট</string>
+    <string name="optimize_section_shortcuts">সিস্টেম সেটিংস শর্টকাট</string>
+    <string name="optimize_copy_flag">ফ্ল্যাগ কপি</string>
+
+    <string name="check_display_title">হাই রিফ্রেশ রেট (120Hz) সেট করুন</string>
+    <string name="check_display_desc">Android ডিসপ্লে সেটিংসে 120Hz বা Smooth Display বেছে নিন যাতে Chrome সর্বোচ্চ রিফ্রেশ রেট ব্যবহার করতে পারে।</string>
+    <string name="check_gpu_blocklist_title">সফটওয়্যার রেন্ডারিং লিস্ট ওভাররাইড</string>
+    <string name="check_gpu_blocklist_desc">ফ্ল্যাগটি কপি করে Chrome অ্যাড্রেস বারে পেস্ট করুন যাতে GPU-ভিত্তিক WebGL এক্সিলারেশন চালু হয়।</string>
+    <string name="check_gpu_raster_title">GPU Rasterization চালু করুন</string>
+    <string name="check_gpu_raster_desc">Chrome-এর গ্রাফিক্স ড্রয়িং GPU-তে পাঠিয়ে স্ক্রল ও ইনপুট রেসপন্স আরও মসৃণ করে।</string>
+    <string name="check_chrome_battery_title">Chrome ব্যাটারি Unrestricted করুন</string>
+    <string name="check_chrome_battery_desc">খেলার সময় Android যাতে Chrome-কে অতিরিক্ত সীমাবদ্ধ না করে তা নিশ্চিত করে।</string>
+    <string name="check_battery_saver_title">খেলার আগে ব্যাটারি সেভার বন্ধ করুন</string>
+    <string name="check_battery_saver_desc">ব্যাটারি সেভার ডিসপ্লে রেট 60Hz-এ নামিয়ে আনে ও CPU পারফরম্যান্স সীমিত করে।</string>
+    <string name="check_storage_title">কমপক্ষে ১৫% স্টোরেজ খালি রাখুন</string>
+    <string name="check_storage_desc">পর্যাপ্ত খালি জায়গা Chrome শেডার ক্যাশ ও গেমের স্থায়িত্ব বজায় রাখতে সাহায্য করে।</string>
+
+    <string name="shortcut_display_title">ডিসপ্লে ও রিফ্রেশ রেট</string>
+    <string name="shortcut_display_desc">Smooth Display / 60-90-120Hz সেটিংস খুলুন</string>
+    <string name="shortcut_chrome_title">Chrome অ্যাপ ও ব্যাটারি</string>
+    <string name="shortcut_chrome_desc">ব্যাটারি ব্যবহার ও ক্যাশ সেটিংস নিরাপদে পরিবর্তন করুন</string>
+    <string name="shortcut_battery_title">ব্যাটারি সেভার সেটিংস</string>
+    <string name="shortcut_battery_desc">পাওয়ার থ্রটলিং ও পারফরম্যান্স মোড পরিচালনা করুন</string>
+    <string name="shortcut_storage_title">ডিভাইস স্টোরেজ</string>
+    <string name="shortcut_storage_desc">শেডার ক্যাশের জন্য খালি জায়গা দেখুন</string>
+    <string name="shortcut_dev_title">ডেভেলপার অপশন</string>
+    <string name="shortcut_dev_desc">চালু থাকলে Show Refresh Rate ওভারলে দেখুন</string>
+
+    <string name="safety_title">স্বচ্ছতা ও নিরাপত্তার প্রতিশ্রুতি</string>
+    <string name="safety_body">COD FPS Optimizer কখনোই ভুয়া 120 FPS আনলক দাবি করে না, Call of Durniti-র ফাইল পরিবর্তন করে না, Chrome-এ কোড ইনজেক্ট করে না এবং কোনো রুট বা ADB বাইপাস ব্যবহার করে না। সব উন্নতি যাচাইকৃত Android সেটিংসের ওপর নির্ভরশীল।</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_title">সেটিংস</string>
+    <string name="settings_subtitle">পছন্দসমূহ অফলাইনে এই ডিভাইসে সংরক্ষিত থাকে</string>
+    <string name="settings_language_title">ভাষা / Language</string>
+    <string name="settings_language_en">English</string>
+    <string name="settings_language_bn">বাংলা (Bengali)</string>
+
+    <string name="settings_refresh_title">অ্যাপের ডিসপ্লে মোড পছন্দ</string>
+    <string name="settings_refresh_auto">সিস্টেম অটো</string>
+    <string name="settings_refresh_note">এটি শুধু এই অ্যাপ উইন্ডোর জন্য রিফ্রেশ রেট অনুরোধ করে। Android Chrome বা সিস্টেম-স্তরের রেট পরিবর্তন করতে অ্যাপকে অনুমতি দেয় না। আগের অবস্থায় ফিরতে রিস্টোর চাপুন।</string>
+    <string name="settings_restore_default">আগের / অটো মোডে ফিরুন</string>
+
+    <string name="settings_polling_title">টেলিমেট্রি আপডেট সময়</string>
+    <string name="settings_polling_fast">১ সেকেন্ড (লাইভ)</string>
+    <string name="settings_polling_balanced">১.৫ সেকেন্ড (সুষম)</string>
+    <string name="settings_polling_eco">৩ সেকেন্ড (ব্যাটারি সেভ)</string>
+
+    <string name="settings_device_title">টার্গেট ডিভাইস প্রোফাইল</string>
+    <string name="settings_device_moto_match">Motorola Edge 60 Fusion শনাক্ত হয়েছে</string>
+    <string name="settings_device_other_fmt">%1$s %2$s ডিভাইসে চলছে (Motorola Edge 60 Fusion 120Hz প্রোফাইলের জন্য সাজানো)</string>
+    <string name="settings_device_android_fmt">Android %1$s (API %2$d)</string>
+
+    <string name="settings_privacy_title">অফলাইন ও জিরো-পারমিশন ডিজাইন</string>
+    <string name="settings_privacy_body">এই অ্যাপে কোনো অ্যানালিটিক্স, ক্লাউড সার্ভার বা ঝুঁকিপূর্ণ পারমিশন নেই। Chrome-এ https://callofdurniti.com/ চালু করা ছাড়া সবকিছু সম্পূর্ণ অফলাইনে চলে।</string>
+    <string name="settings_version_fmt">ভার্সন %1$s • লোকাল DataStore</string>
+
+    <!-- Feedback Snackbars -->
+    <string name="feedback_opened_chrome">Chrome-এ Call of Durniti চালু হচ্ছে</string>
+    <string name="feedback_opened_browser">Chrome পাওয়া যায়নি — ডিফল্ট ব্রাউজারে খোলা হচ্ছে</string>
+    <string name="feedback_launch_failed">গেম খোলার জন্য কোনো ব্রাউজার পাওয়া যায়নি</string>
+    <string name="feedback_shortcut_requested">হোম স্ক্রিন শর্টকাট অনুরোধ পাঠানো হয়েছে</string>
+    <string name="feedback_shortcut_unsupported">লঞ্চার পিনড শর্টকাট সমর্থন করে না</string>
+    <string name="feedback_flag_copied">কপি হয়েছে! Chrome অ্যাড্রেস বারে পেস্ট করুন</string>
+    <string name="feedback_settings_opened">Android সেটিংস খোলা হচ্ছে</string>
+    <string name="feedback_settings_unavailable">এই সেটিংস স্ক্রিন ডিভাইসে পাওয়া যায়নি</string>
+    <string name="feedback_mode_applied">অ্যাপের ডিসপ্লে পছন্দ %1$d Hz-এ সেট হয়েছে</string>
+    <string name="feedback_mode_restored">ডিফল্ট সিস্টেম ডিসপ্লে মোডে ফিরেছে</string>
+    <string name="feedback_mode_unsupported">অনুরোধকৃত রিফ্রেশ রেট এই ডিসপ্লে সমর্থন করে না</string>
+
+    <!-- Accessibility Content Descriptions -->
+    <string name="cd_refresh_gauge">বর্তমান ডিসপ্লে রিফ্রেশ রেট গেজ</string>
+    <string name="cd_game_banner">Call of Durniti লঞ্চার ব্যানার</string>
+    <string name="cd_frame_graph">লাইভ অ্যাপ ফ্রেম-টাইম গ্রাফ</string>
+    <string name="cd_checked">সম্পন্ন</string>
+    <string name="cd_unchecked">অসম্পন্ন</string>
+</resources>

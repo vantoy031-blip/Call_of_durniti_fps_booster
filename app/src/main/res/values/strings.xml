@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">COD Optimizer</string>
+    <string name="brand_title">COD FPS OPTIMIZER</string>
+    <string name="brand_subtitle">DISPLAY &amp; TELEMETRY MANAGER</string>
+    <string name="shortcut_call_of_durniti">Call of Durniti</string>
+
+    <!-- Navigation -->
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_monitor">Monitor</string>
+    <string name="nav_optimize">Optimize</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_refresh_label">DISPLAY REFRESH RATE</string>
+    <string name="dashboard_display_cap">Display Capability</string>
+    <string name="dashboard_active_mode">Active</string>
+    <string name="dashboard_max_supported">Max %1$d Hz</string>
+    <string name="dashboard_resolution_fmt">%1$s • %2$d Hz Panel</string>
+    <string name="dashboard_open_display_settings">Display Settings</string>
+    <string name="dashboard_android_limit_short">In-app preview only • System rate set in Android Settings</string>
+    <string name="dashboard_game_title">Call of Durniti</string>
+    <string name="dashboard_game_subtitle">Official web game • Launches safely in Chrome</string>
+    <string name="dashboard_launch_button">Launch Game</string>
+    <string name="dashboard_pin_shortcut">Add Shortcut</string>
+    <string name="dashboard_chrome_detected">Chrome Ready</string>
+    <string name="dashboard_browser_fallback">Default Browser</string>
+
+    <!-- Quick metrics -->
+    <string name="metric_ram_title">RAM Used</string>
+    <string name="metric_ram_avail_fmt">%1$s free</string>
+    <string name="metric_thermal_title">Thermal Status</string>
+    <string name="metric_battery_title">Battery</string>
+    <string name="metric_battery_charging">Charging</string>
+    <string name="metric_readiness_title">Readiness</string>
+    <string name="readiness_optimal">Optimal</string>
+    <string name="readiness_good">Good</string>
+    <string name="readiness_caution">Caution</string>
+
+    <!-- Honesty / Game FPS Banner -->
+    <string name="game_fps_status_title">Game FPS unavailable</string>
+    <string name="game_fps_status_body">Android isolates Chrome graphics buffers for security. Actual Call of Durniti FPS cannot be read externally—only the display refresh rate and in-app frame pacing are shown.</string>
+    <string name="badge_display_hz_only">Hz ≠ FPS</string>
+
+    <!-- Thermal Levels -->
+    <string name="thermal_normal">Normal</string>
+    <string name="thermal_light">Light</string>
+    <string name="thermal_moderate">Moderate</string>
+    <string name="thermal_severe">Severe</string>
+    <string name="thermal_critical">Critical</string>
+    <string name="thermal_emergency">Emergency</string>
+    <string name="thermal_shutdown">Shutdown</string>
+    <string name="thermal_unknown">Unavailable</string>
+
+    <!-- Monitor Screen -->
+    <string name="monitor_title">Performance Monitor</string>
+    <string name="monitor_subtitle">Live hardware readings via official Android APIs</string>
+    <string name="monitor_cpu_title">CPU &amp; Platform</string>
+    <string name="monitor_cpu_cores_fmt">%1$d Cores</string>
+    <string name="monitor_cpu_freq_restricted">Clock freq restricted by Android</string>
+    <string name="monitor_cpu_freq_fmt">%1$d MHz / %2$d MHz</string>
+    <string name="monitor_cpu_max_only_fmt">Max %1$d MHz (current restricted)</string>
+    <string name="monitor_cpu_abi_label">ABI</string>
+    <string name="monitor_cpu_hw_label">Hardware</string>
+
+    <string name="monitor_ram_title">Memory Monitor</string>
+    <string name="monitor_ram_total_fmt">Total %1$s</string>
+    <string name="monitor_ram_used_fmt">Used %1$s</string>
+    <string name="monitor_ram_free_fmt">Available %1$s</string>
+    <string name="monitor_ram_low_warning">System reports low memory pressure</string>
+
+    <string name="monitor_thermal_title">Thermal &amp; Battery</string>
+    <string name="monitor_battery_temp_fmt">%1$.1f°C</string>
+    <string name="monitor_temp_unavailable">Temp N/A</string>
+    <string name="monitor_voltage_fmt">%1$d mV</string>
+    <string name="monitor_headroom_fmt">Thermal headroom: %1$.2f</string>
+    <string name="monitor_power_save_on">Battery Saver Active</string>
+    <string name="monitor_power_save_off">Standard Power Mode</string>
+    <string name="monitor_thermal_api_note">Android PowerManager thermal API</string>
+
+    <string name="monitor_frame_title">Frame-Time Stability</string>
+    <string name="monitor_frame_disclaimer">In-app VSYNC pacing probe (NOT Call of Durniti FPS)</string>
+    <string name="monitor_probe_pause">Pause</string>
+    <string name="monitor_probe_resume">Measure</string>
+    <string name="monitor_probe_reset">Reset</string>
+    <string name="monitor_frame_avg">Avg Frame</string>
+    <string name="monitor_frame_budget">Target Budget</string>
+    <string name="monitor_frame_jitter">Jitter</string>
+    <string name="monitor_frame_jank">Over-Budget</string>
+    <string name="monitor_frame_stability_fmt">%1$d%% Stable</string>
+    <string name="monitor_frame_empty">Start the probe to visualize live VSYNC frame times.</string>
+
+    <!-- Optimize Screen -->
+    <string name="optimize_title">Safe Optimization</string>
+    <string name="optimize_subtitle">No root, no overclocking, no anti-cheat interference</string>
+    <string name="optimize_progress_fmt">%1$d of %2$d completed</string>
+    <string name="optimize_section_checklist">Chrome &amp; Device Checklist</string>
+    <string name="optimize_section_shortcuts">System Setting Shortcuts</string>
+    <string name="optimize_copy_flag">Copy Flag</string>
+
+    <string name="check_display_title">Set High Refresh Rate (120Hz)</string>
+    <string name="check_display_desc">In Android Display Settings, choose 120Hz or Smooth Display so Chrome can render up to the panel maximum.</string>
+    <string name="check_gpu_blocklist_title">Override Software Rendering List</string>
+    <string name="check_gpu_blocklist_desc">Copy flag and paste in Chrome address bar to enable hardware WebGL acceleration on compatible GPUs.</string>
+    <string name="check_gpu_raster_title">Enable GPU Rasterization</string>
+    <string name="check_gpu_raster_desc">Offloads 2D page &amp; HUD layer drawing to the GPU for smoother scrolling and input response in Chrome.</string>
+    <string name="check_chrome_battery_title">Set Chrome Battery to Unrestricted</string>
+    <string name="check_chrome_battery_desc">Prevents Android from aggressively throttling Chrome background threads during intense gameplay sessions.</string>
+    <string name="check_battery_saver_title">Disable Battery Saver Before Playing</string>
+    <string name="check_battery_saver_desc">Battery Saver caps display refresh rate at 60Hz and limits peak CPU scheduling on Motorola devices.</string>
+    <string name="check_storage_title">Keep 15%+ Free Storage</string>
+    <string name="check_storage_desc">Free space helps Chrome cache shaders, game textures, and Android compile updates without stutter.</string>
+
+    <string name="shortcut_display_title">Display &amp; Refresh Rate</string>
+    <string name="shortcut_display_desc">Open Smooth Display / 60-90-120Hz controls</string>
+    <string name="shortcut_chrome_title">Chrome App &amp; Battery</string>
+    <string name="shortcut_chrome_desc">Adjust Battery usage and Clear Cache safely</string>
+    <string name="shortcut_battery_title">Battery Saver Settings</string>
+    <string name="shortcut_battery_desc">Manage power throttling and performance mode</string>
+    <string name="shortcut_storage_title">Device Storage</string>
+    <string name="shortcut_storage_desc">Inspect free storage for shader caching</string>
+    <string name="shortcut_dev_title">Developer Options</string>
+    <string name="shortcut_dev_desc">Inspect Show Refresh Rate overlay if enabled</string>
+
+    <string name="safety_title">Transparency &amp; Safety Promise</string>
+    <string name="safety_body">COD FPS Optimizer never unlocks hidden 120 FPS modes, never modifies Call of Durniti files, never injects code into Chrome, and requires zero root or ADB bypasses. All improvements come from verified Android settings and thermal awareness.</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_subtitle">Preferences saved offline on this device</string>
+    <string name="settings_language_title">Language / ভাষা</string>
+    <string name="settings_language_en">English</string>
+    <string name="settings_language_bn">বাংলা (Bengali)</string>
+
+    <string name="settings_refresh_title">In-App Display Mode Preference</string>
+    <string name="settings_refresh_auto">System Auto</string>
+    <string name="settings_refresh_note">Requests a preferred display mode for this app window only. Android does not allow apps to force system-wide refresh rate inside Chrome. Use Restore to return to default.</string>
+    <string name="settings_restore_default">Restore Previous / Auto</string>
+
+    <string name="settings_polling_title">Telemetry Refresh Interval</string>
+    <string name="settings_polling_fast">1s (Live)</string>
+    <string name="settings_polling_balanced">1.5s (Balanced)</string>
+    <string name="settings_polling_eco">3s (Battery Saver)</string>
+
+    <string name="settings_device_title">Target Device Profile</string>
+    <string name="settings_device_moto_match">Motorola Edge 60 Fusion detected</string>
+    <string name="settings_device_other_fmt">Running on %1$s %2$s (tuned for Motorola Edge 60 Fusion 120Hz profile)</string>
+    <string name="settings_device_android_fmt">Android %1$s (API %2$d)</string>
+
+    <string name="settings_privacy_title">Offline &amp; Zero-Permission Design</string>
+    <string name="settings_privacy_body">This app uses no analytics, no cloud servers, and no dangerous permissions. It works fully offline except when launching https://callofdurniti.com/ in Chrome.</string>
+    <string name="settings_version_fmt">Version %1$s • Local DataStore</string>
+
+    <!-- Feedback Snackbars -->
+    <string name="feedback_opened_chrome">Launching Call of Durniti in Chrome</string>
+    <string name="feedback_opened_browser">Chrome not found — opening in default browser</string>
+    <string name="feedback_launch_failed">No browser available to open Call of Durniti</string>
+    <string name="feedback_shortcut_requested">Home Screen shortcut prompt sent</string>
+    <string name="feedback_shortcut_unsupported">Launcher does not support pinned shortcuts</string>
+    <string name="feedback_flag_copied">Copied! Paste into Chrome address bar</string>
+    <string name="feedback_settings_opened">Opening Android Settings</string>
+    <string name="feedback_settings_unavailable">This settings screen is unavailable on your device</string>
+    <string name="feedback_mode_applied">In-app display preference updated to %1$d Hz</string>
+    <string name="feedback_mode_restored">Restored default system display mode</string>
+    <string name="feedback_mode_unsupported">Requested refresh rate is not supported by this display</string>
+
+    <!-- Accessibility Content Descriptions -->
+    <string name="cd_refresh_gauge">Current display refresh rate gauge</string>
+    <string name="cd_game_banner">Call of Durniti launcher banner</string>
+    <string name="cd_frame_graph">Live in-app frame time stability graph</string>
+    <string name="cd_checked">Completed</string>
+    <string name="cd_unchecked">Not completed</string>
+</resources>
